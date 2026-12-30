@@ -1,6 +1,8 @@
 ﻿class Note:
     def __init__(self, title: str, text: str, tags=None):
-        self._title = title
+        if not title or not title.strip():
+            raise ValueError("title бос болмауы керек")
+        self._title = title.strip()
         self._text = text
         self._tags = tags or []
 
