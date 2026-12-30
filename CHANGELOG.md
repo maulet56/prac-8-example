@@ -1,0 +1,9 @@
+﻿- Revert "fix: MAX_NOTES"
+- fix: MAX_NOTES
+- config: MAX_NOTES=60
+- config: MAX_NOTES=70
+- fix: title ╤В╨╡╨║╤Б╨╡╤А╤Г
+- feat: word_count
+- docs: README, .gitignore
+- feat: ╨║╨╛╨╜╤Д╨╕╨│╤Г╤А╨░╤Ж╨╕╤П
+- feat: Note ╨║╨╗╨░╤Б╤Л
