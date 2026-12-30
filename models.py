@@ -11,3 +11,4 @@
 
     def __str__(self) -> str:
         return f"{self._title}: {self._text}"
+"""Note класы."""
